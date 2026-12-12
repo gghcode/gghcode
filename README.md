@@ -1,4 +1,4 @@
-# Hi, I'm Owen (Gyuhwan Kim)
+# Hi, I'm Gyuhwan Kim
 
 I’m a Site Reliability Engineer at [Daangn](https://github.com/daangn). I build deployment platforms and work on making rollouts safer and builds faster.
 
